@@ -17,8 +17,6 @@ Since 2023 I have been turning that experience into rules that AI models can fol
 
 [prompt-engineering-for-journalism](https://github.com/nyzdlk/prompt-engineering-for-journalism): the method, the rules and the systems I build and test.
 
-Current work: [Editorial Rule System](https://github.com/nyzdlk/prompt-engineering-for-journalism/tree/main/editorial-rule-system), a tested rule system for writing and auditing TV news with AI.
-
 ### Contact
 
 Open to conversations with researchers, newsrooms and educators working on journalism and AI.
@@ -42,7 +40,7 @@ Open to conversations with researchers, newsrooms and educators working on journ
 
 Gazetecilik ve yapay zeka üzerine çalışan araştırmacılar, haber odaları ve eğitimcilerle görüşmeye açığım.
 
-**Ana depo:** [prompt-engineering-for-journalism](https://github.com/nyzdlk/prompt-engineering-for-journalism) · **Güncel çalışma:** [Editoryal Kural Sistemi](https://github.com/nyzdlk/prompt-engineering-for-journalism/tree/main/editorial-rule-system)
+**Ana depo:** [prompt-engineering-for-journalism](https://github.com/nyzdlk/prompt-engineering-for-journalism)
 
 [LinkedIn: Niyazi Dölek](https://www.linkedin.com/in/niyazi-d%C3%B6lek-01b037333/) · niyazidolek@yandex.com
 
